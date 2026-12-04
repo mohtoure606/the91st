@@ -40,6 +40,86 @@
         "subject": "Interested in FC Ogden (via The 91st)"
       },
       "summary": "A community-run professional club in Ogden, Utah, kicking off in UPSL Division 1 in spring 2028."
+    },
+    {
+      "id": "loveyourbrain",
+      "name": "LoveYourBrain",
+      "category": "wellbeing",
+      "url": "https://www.loveyourbrain.com/",
+      "site_label": "loveyourbrain.com",
+      "since": "December 2026",
+      "logo": "/assets/img/partners/loveyourbrain.png",
+      "logo_w": 240,
+      "logo_h": 240,
+      "kicker": "Wellbeing partner · Brain health",
+      "tagline": "Free programs for the mind, body, and community after a brain injury.",
+      "story": [
+        "LoveYourBrain is a national nonprofit supporting the mental, physical, and social well-being of people affected by brain injury, including concussion. Its programs combine mindfulness, yoga, education, and community.",
+        "Mindset is a free, six-week online program with peer support and tools shown to improve mental health, sleep, and connection. It runs every January, April, July, and October, with groups for athletes and people recovering from concussion.",
+        "Anyone can use Mindset On Your Own, the Meditation and Yoga Library, and the Learning Lab speaker series for free, with or without a brain injury. The 91st points players dealing with concussions, injuries, or a hard transition to these resources."
+      ],
+      "facts": [
+        [
+          "Programs",
+          "Free, online"
+        ],
+        [
+          "Mindset cohorts",
+          "Jan · Apr · Jul · Oct"
+        ],
+        [
+          "Founded",
+          "2014"
+        ]
+      ],
+      "contact": {
+        "name": "LoveYourBrain team",
+        "role": "General inquiries",
+        "email": "info@loveyourbrain.com",
+        "note": "Dealing with a concussion or brain injury? Start with Mindset, or reach out to their team with questions.",
+        "subject": "Question about LoveYourBrain programs (via The 91st)"
+      },
+      "summary": "Free online programs for brain health, including Mindset for athletes and people recovering from concussion."
+    },
+    {
+      "id": "athlete-mental-health-co",
+      "name": "Athlete Mental Health Co.",
+      "category": "wellbeing",
+      "url": "https://www.athletementalhealthco.com/",
+      "site_label": "athletementalhealthco.com",
+      "since": "November 2026",
+      "logo": "/assets/img/partners/athlete-mental-health-co.png",
+      "logo_w": 240,
+      "logo_h": 240,
+      "kicker": "Wellbeing partner · Counseling for athletes",
+      "tagline": "Mental health counseling built around the athlete.",
+      "story": [
+        "Athlete Mental Health Co. provides specialized mental health counseling for athletes, helping them through the pressure of competition, injuries, setbacks, and life off the field.",
+        "Their counselors work with athletes on mental and emotional health, meaningful growth, and getting through challenging circumstances on and off the field.",
+        "They currently serve clients in Ohio, Colorado, Arizona, Wyoming, Minnesota, Missouri, Oklahoma, Arkansas, Louisiana, Georgia, Tennessee, and Indiana. The initial consultation is free."
+      ],
+      "facts": [
+        [
+          "Services",
+          "Counseling, athlete support, team consultations"
+        ],
+        [
+          "First consultation",
+          "Free"
+        ],
+        [
+          "States served",
+          "12"
+        ]
+      ],
+      "contact": {
+        "name": "Ryan",
+        "role": "Athlete Mental Health Co.",
+        "email": "ryan@athletementalhealthco.com",
+        "note": "Want to talk with a counselor who understands athletes? Reach out to set up a free first consultation.",
+        "subject": "Counseling inquiry (via The 91st)"
+      },
+      "summary": "Mental health counseling for athletes, with a free first consultation, in 12 states."
     }
   ]
 }
