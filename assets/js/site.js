@@ -166,7 +166,7 @@
   /* ---------- 3D tilt (pointer devices only) ---------- */
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
-  if (false && !reduce && finePointer) { /* tilt turned off: calmer, simpler look */
+  if (!reduce && finePointer) {
     document.querySelectorAll(".tilt").forEach(function (el) {
       var max = parseFloat(el.getAttribute("data-tilt-max")) || 9;
       var raf = 0;

@@ -1,26 +1,32 @@
-<!--meta {"title": "Our Players", "description": "Meet the college soccer players The 91st Foundation supports, with film, stats, and their path so far.", "path": "/stories/", "nav": "stories"} -->
+<!--meta {"title": "Our Players", "description": "Meet the players: profiles with stats, career history, honours, and full interviews for Alejandro Silva, Gilles Aurelien, Bony Ulrich, Elijah Tenger, and Sharif Sayawu.", "path": "/stories/", "nav": "stories"} -->
 
 <script>
-/* Old links like /stories/#gilles-aurelien open the player's own profile page. */
-(function () { var ids = {{player_ids}}; var h = location.hash.slice(1).replace('elijah-tanger', 'elijah-tenger'); if (ids.indexOf(h) > -1) location.replace('/stories/' + h + '/'); })();
+  /* Old links like /stories/#gilles-aurelien open the player's own profile page. */
+  (function () { var ids = {{player_ids}}; var h = location.hash.slice(1).replace('elijah-tanger', 'elijah-tenger'); if (ids.indexOf(h) > -1) location.replace('/stories/' + h + '/'); })();
 </script>
 
-<section class="s-top" aria-labelledby="pl-h">
-  <div class="wrap">
-    <h1 class="display" id="pl-h">Our players</h1>
-    <p class="s-lede">Tap a player for film, stats, and their story. Recruiting? <a href="/partners/#inquiry">Get in touch</a>.</p>
-  </div>
-</section>
+{{featured_story}}
 
-<section class="s-band s-band--tight" aria-label="Players">
+<section class="section section--mint" aria-labelledby="roster-h">
   <div class="wrap wrap--wide">
+    <div class="head-row">
+      <div>
+        <p class="eyebrow reveal">The players</p>
+        <h2 class="h2 reveal d1" id="roster-h">Every player has a story.</h2>
+      </div>
+      <p class="reveal d2">Tap a player for film, stats, and their path so far. Interested in a player? <a href="/partners/?type=club#inquiry">Contact us</a>.</p>
+    </div>
     {{roster}}
   </div>
 </section>
 
+
 <section class="cta-band" aria-labelledby="cta-title">
   <div class="wrap inner">
-    <h2 class="h2" id="cta-title">Are you a player?</h2>
-    <div class="btn-row"><a class="btn btn--dark" href="/players/">Share your story</a></div>
+    <h2 class="h2" id="cta-title">Have a story to tell?</h2>
+    <div class="btn-row">
+      <a class="btn btn--dark" href="/players/#apply">Share your story</a>
+      <a class="btn btn--light" href="/partners/?type=club#inquiry">Clubs: get in touch</a>
+    </div>
   </div>
 </section>
