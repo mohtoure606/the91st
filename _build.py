@@ -29,12 +29,10 @@ MISSING = []
 REDIRECTS = {"/stories/elijah-tanger/": "/stories/elijah-tenger/"}
 
 NAV = [
-    ("stories", "/stories/", "Our Players"),
-    ("mission", "/mission/", "Our Mission"),
+    ("stories", "/stories/", "Players"),
     ("players", "/players/", "Get Support"),
-    ("partners", "/partners/", "Partnerships"),
-    ("resources", "/resources/", "Resources"),
-    ("involved", "/get-involved/", "Get Involved"),
+    ("partners", "/partners/", "Partners"),
+    ("mission", "/mission/", "About"),
 ]
 
 esc = html.escape
@@ -510,7 +508,17 @@ def resource_nav():
         for c in RESOURCES["categories"]) + "</div>"
 
 
+def partner_logos():
+    """Simple row of partner logos for the Partners page."""
+    tiles = "".join(
+        f'<a class="s-logo" href="{esc(pt["url"])}" target="_blank" rel="noopener">'
+        f'<img src="{esc(pt["logo"])}" alt="" width="{pt.get("logo_w", 180)}" height="{pt.get("logo_h", 240)}" loading="lazy">'
+        f'<span><b>{esc(pt["name"])}</b>{esc(pt.get("summary", ""))}</span></a>' for pt in PARTNERS)
+    return f'<div class="s-logos">{tiles}</div>'
+
+
 BLOCKS = {
+    "partner_logos": partner_logos,
     "players_rail": players_rail,
     "roster": roster,
     "featured_story": featured_story,
